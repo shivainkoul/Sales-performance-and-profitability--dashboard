@@ -32,7 +32,7 @@ An interactive Excel dashboard analyzing sales and profitability across 17 Europ
 ## 5. Highlights
 
 ### i. Business Problem
-With sales spread across countries, channels and product categories, XYZ needs a clear view of where revenue and profit come from and how they change over the year.
+With sales spread across countries, channels and product categories, Co. needs a clear view of where revenue and profit come from and how they change over the year.
 
 ### ii. Goal of the Dashboard
 - Track headline KPIs at a glance
